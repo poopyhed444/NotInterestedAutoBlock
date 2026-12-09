@@ -1,0 +1,117 @@
+:root {
+  color-scheme: light dark;
+  font: 14px/1.45 system-ui, sans-serif;
+  background: Canvas;
+  color: CanvasText;
+  accent-color: #1d9bf0;
+}
+
+body {
+  width: 310px;
+  margin: 0;
+}
+
+main {
+  padding: 16px;
+}
+
+h1 {
+  font-size: 17px;
+  margin: 0 0 10px;
+}
+
+.page-status {
+  margin: 0 0 9px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: color-mix(in srgb, CanvasText 7%, Canvas);
+}
+
+.page-status p {
+  margin: 0;
+}
+
+#page-mode {
+  font-weight: 600;
+}
+
+#page-counts {
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 35px;
+  cursor: pointer;
+}
+
+.options {
+  padding-top: 6px;
+  margin-top: 5px;
+  border-top: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+}
+
+input {
+  margin: 0;
+  inline-size: 16px;
+  block-size: 16px;
+}
+
+.regional-rules {
+  border-top: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+  margin-top: 8px;
+  padding-top: 9px;
+}
+
+.regional-rules h2 {
+  margin: 0 0 5px;
+  font-size: 13px;
+}
+
+.regional-rules button {
+  padding: 5px 8px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.import-link {
+  display: block;
+  margin: 7px 0;
+}
+
+body.import-page {
+  width: min(100%, 440px);
+  margin: 24px auto;
+}
+
+.import-page input[type="file"] {
+  inline-size: auto;
+  block-size: auto;
+  max-width: 100%;
+}
+
+.regional-rules ul {
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.regional-rules li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  border-top: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+  padding-block: 5px;
+}
+
+.regional-rules li span {
+  overflow-wrap: anywhere;
+}
+
+#status:empty, #page-counts:empty, #pick-status:empty, #image-status:empty, label[hidden] {
+  display: none;
+}

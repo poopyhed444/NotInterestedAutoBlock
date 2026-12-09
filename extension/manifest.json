@@ -1,0 +1,61 @@
+{
+  "manifest_version": 3,
+  "name": "X Repeat Filter",
+  "version": "0.3.5",
+  "minimum_chrome_version": "121",
+  "description": "Fold repeated posts and replies on X and flag common engagement bait.",
+  "permissions": [
+    "storage",
+    "offscreen"
+  ],
+  "optional_host_permissions": [
+    "https://pbs.twimg.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self';"
+  },
+  "action": {
+    "default_title": "X Repeat Filter",
+    "default_popup": "settings.html"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "x-repeat-filter@local.invalid",
+      "strict_min_version": "128.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    },
+    "gecko_android": {
+      "strict_min_version": "128.0"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": [
+        "duplicates.js",
+        "regions.js",
+        "rule-editor.js",
+        "feedback.js",
+        "content.js"
+      ],
+      "css": [
+        "content.css",
+        "feedback.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

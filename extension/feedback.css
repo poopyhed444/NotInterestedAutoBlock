@@ -1,0 +1,81 @@
+[data-x-repeat-feedback] {
+  position: fixed;
+  z-index: 10000;
+  inset: auto 16px 16px auto;
+  display: block;
+  box-sizing: border-box;
+  width: min(360px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
+  padding: 16px;
+  border: 1px solid color-mix(in srgb, CanvasText 18%, Canvas);
+  border-radius: 14px;
+  color-scheme: light dark;
+  background: Canvas;
+  color: CanvasText;
+  box-shadow: 0 8px 32px #0005;
+  font: 14px/1.4 system-ui, sans-serif;
+}
+
+[data-x-repeat-feedback][hidden] {
+  display: none;
+}
+
+[data-x-repeat-feedback] header,
+.x-repeat-feedback-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+[data-x-repeat-feedback] h2 {
+  margin: 0;
+  font-size: 17px;
+}
+
+[data-x-repeat-feedback] label {
+  display: block;
+  margin-block: 10px;
+}
+
+[data-x-repeat-feedback] :is(input, select) {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 36px;
+  margin-top: 4px;
+  padding: 5px 8px;
+  border: 1px solid color-mix(in srgb, CanvasText 30%, Canvas);
+  border-radius: 6px;
+  background: Canvas;
+  color: CanvasText;
+  font: inherit;
+}
+
+[data-x-repeat-feedback] :is(p, ul) {
+  margin-block: 8px;
+}
+
+[data-x-repeat-feedback] :is(p, ul):empty,
+[data-x-repeat-feedback] details[hidden],
+[data-x-repeat-feedback] button[hidden] {
+  display: none;
+}
+
+[data-x-repeat-feedback] :is([data-counts], [data-reasons]) {
+  white-space: pre-line;
+}
+
+[data-x-repeat-feedback] :is([data-examples], [data-unknowns]) {
+  padding-inline-start: 20px;
+}
+
+[data-x-repeat-feedback] summary {
+  cursor: pointer;
+}
+
+[data-x-repeat-feedback] button:disabled {
+  cursor: default;
+  opacity: 0.55;
+}

@@ -1,0 +1,65 @@
+{
+  "baseline": {
+    "authors": 26,
+    "country_labels": 19,
+    "india": 1,
+    "region_only": 7,
+    "unresolved": 0,
+    "followed": 0,
+    "south_asia_label": 2,
+    "target_matches": 3,
+    "target_percent": 11.5
+  },
+  "immediate_followup": {
+    "authors": 26,
+    "country_labels": 23,
+    "india": 0,
+    "region_only": 3,
+    "unresolved": 0,
+    "followed": 0,
+    "south_asia_label": 1,
+    "target_matches": 1,
+    "target_percent": 3.8
+  },
+  "delayed_followups": {
+    "2026-11-23": {
+      "n": 28,
+      "matches": 1,
+      "india_labels": 1,
+      "south_asia_labels": 0,
+      "uncertain_or_missing": 0
+    },
+    "2026-11-24": {
+      "n": 7,
+      "matches": 1,
+      "india_labels": 0,
+      "south_asia_labels": 1,
+      "uncertain_or_missing": 0
+    },
+    "2026-11-25": {
+      "n": 45,
+      "matches": 0,
+      "india_labels": 0,
+      "south_asia_labels": 0,
+      "uncertain_or_missing": 0
+    },
+    "2026-11-27": {
+      "n": 38,
+      "matches": 2,
+      "india_labels": 2,
+      "south_asia_labels": 0,
+      "uncertain_or_missing": 0
+    },
+    "2026-11-30": {
+      "n": 13,
+      "matches": 1,
+      "india_labels": 0,
+      "south_asia_labels": 1,
+      "uncertain_or_missing": 0
+    }
+  },
+  "pooled_delayed_followups": {
+    "n": 131,
+    "matches": 5
+  }
+}

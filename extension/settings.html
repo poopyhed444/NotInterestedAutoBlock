@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>X Repeat Filter</title>
+    <link rel="stylesheet" href="settings.css">
+    <script src="duplicates.js" defer></script>
+    <script src="regions.js" defer></script>
+    <script src="settings.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>X Repeat Filter</h1>
+      <section class="page-status" aria-live="polite" aria-atomic="true">
+        <p id="page-mode">Checking this tab…</p>
+        <p id="page-counts"></p>
+      </section>
+      <label><input type="checkbox" id="enabled"> Filter on x.com</label>
+      <div class="options">
+        <label><input type="checkbox" id="foldPosts"> Fold copies in For You</label>
+        <label><input type="checkbox" id="foldReplies"> Fold copies in threads</label>
+        <label><input type="checkbox" id="labelBait"> Flag common engagement bait</label>
+      </div>
+      <section class="regional-rules">
+        <h2>Content by region</h2>
+        <button type="button" id="add-country">Add country rule</button>
+        <button type="button" id="pick-example">Add rule from a post</button>
+        <a class="import-link" href="locations.html" target="_blank" rel="noopener">Import saved account locations</a>
+        <button type="button" id="open-feedback" disabled>For You feedback</button>
+        <label id="ocr-option" hidden><input type="checkbox" id="read-screenshots"> Read screenshot text on this device</label>
+        <p id="image-status" role="status"></p>
+        <p id="pick-status" role="status"></p>
+        <ul id="region-rules"></ul>
+      </section>
+      <p id="status" role="status"></p>
+    </main>
+  </body>
+</html>

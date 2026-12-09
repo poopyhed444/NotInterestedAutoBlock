@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Import saved account locations</title>
+    <link rel="stylesheet" href="settings.css">
+    <script src="regions.js" defer></script>
+    <script src="location-import.js" defer></script>
+  </head>
+  <body class="import-page">
+    <main>
+      <h1>Import saved account locations</h1>
+      <p>In X-Posed, use Settings → Data &amp; Cache → Export Data. Choose that JSON file below. X Repeat Filter reads the saved account locations on this device.</p>
+      <label for="location-file">X-Posed backup file</label>
+      <input type="file" id="location-file" accept="application/json,.json">
+      <p id="import-status" role="status"></p>
+    </main>
+  </body>
+</html>
